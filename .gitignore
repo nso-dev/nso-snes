@@ -1,0 +1,19 @@
+# User ROMs and installed game modules: never committed
+roms/
+games/
+config/
+repos/*/build/
+repos/*/nobuild
+repos/*/nobuild.old
+repos/*/.*-rom
+*.sfc
+*.smc
+*.sav
+*.state
+embedded_rom.c
+
+# Build output
+*.so
+*.o
+*.a
+*.d

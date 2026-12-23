@@ -1,0 +1,11 @@
+{
+    global:
+        nsomod_get_api;
+        nsomod_raylib_version;
+        nsomod_frame_texture;
+        nsomod_input_pads;
+        nsomod_no_limits;
+        nsomod_snapshot;
+    local:
+        *;
+};
